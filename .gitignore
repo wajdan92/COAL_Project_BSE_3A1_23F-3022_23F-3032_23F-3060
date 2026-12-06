@@ -1,0 +1,6 @@
+*.pdf
+*.zip
+EL-2003*.docx
+COAL_Project_*.docx
+.DS_Store
+handoff/
